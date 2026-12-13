@@ -11,8 +11,8 @@ type StatusBadgeProps = {
 }
 
 export default function StatusBadge({ ledig }: StatusBadgeProps) {
-    void styles // (tas bort när du använder styles)
-    void ledig
+    //void styles // (tas bort när du använder styles)""
+    //void ledig
     return (
         <span
             className={`${styles.badge} ${ledig ? styles.ledig : styles.utlanad}`}

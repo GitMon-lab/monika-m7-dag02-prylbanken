@@ -21,7 +21,7 @@ type PrylKortProps = {
 }
 
 export default function PrylKort({ pryl }: PrylKortProps) {
-    void pryl
+    //void pryl
     // return <div>PrylKort kommer här</div>;
     return (
         <article className={styles.kort}>

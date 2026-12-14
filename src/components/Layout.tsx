@@ -11,7 +11,7 @@ type LayoutProps = {
 export default function Layout({ children }: LayoutProps) {
     // void children
     //grupperar <> till ett gemensamt element
-    // { children} Placerar allt innehåll som skickas in till Layout
+    // { children} Placerar allt innehåll som skickats in till Layout funktionen
     return (
         <>
             <Header />

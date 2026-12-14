@@ -13,8 +13,9 @@ import type { Pryl } from '../types.ts'
 import { formatPris } from '../utils/format.ts'
 
 import StatusBadge from './StatusBadge.tsx'
+import Button from './Button'
 
-import styles from '.Prylkort.module.css'
+import styles from './PrylKort.module.css'
 
 type PrylKortProps = {
     pryl: Pryl
@@ -25,14 +26,16 @@ export default function PrylKort({ pryl }: PrylKortProps) {
     // return <div>PrylKort kommer här</div>;
     return (
         <article className={styles.kort}>
-            <div className={styles.bild} aria-hidden="true"></div>
+            <div className={styles.bild} aria-hidden="true">
+                {pryl.emoji}
+            </div>
             <h3> {pryl.namn} </h3>
 
             <p className={styles.kategori}> {pryl.kategori} </p>
             <p className={styles.agare}> Ägare: {pryl.agare} </p>
             <p className={styles.pris}>{formatPris(pryl.prisPerDag)} per dag</p>
             <StatusBadge ledig={pryl.ledig} />
-            <button disabled={!pryl.ledig}>Låna</button>
+            <Button disabled={!pryl.ledig}>Låna</Button>
         </article>
     )
 }

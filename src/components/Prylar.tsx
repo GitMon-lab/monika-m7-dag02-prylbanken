@@ -13,7 +13,7 @@ type PrylarProps = {
 export default function Prylar({ prylar }: PrylarProps) {
     //void prylar;
     if (prylar.length === 0) {
-        return <p>Inga prylar än.</p>
+        return <p>Inga prylar än. </p>
     }
 
     return (
